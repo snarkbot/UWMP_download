@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local run artifacts
+downloads*/
+box2010.html
+box2010_agency.html
+index.html
+uwmp_2015.html
+uwmp_2020.html
+uwmp_docs_sample.html
+
+# Local user input files
+agencies.csv
+agencies_palo_only.csv
